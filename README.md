@@ -11,8 +11,8 @@ Microsoft Excel (SUM, COUNTA, COUNTIF, Pivot Tables, Pivot Charts, Slicers, Dash
 
 ## Dashboard Preview
 
-![Amazon Sales Dashboard](  <img width="1053" height="854" alt="amazon sales ss" src="https://github.com/user-attachments/assets/ba77e565-e33b-4b8f-873f-857c7d19820a" />
-)
+<img width="1053" height="854" alt="amazon sales ss" src="https://github.com/user-attachments/assets/536eae18-48fc-4110-9346-cfb7daacb751" />
+
 
 [Amazon Sales Data.pdf](https://github.com/user-attachments/files/36163023/Amazon.Sales.Data.2.pdf)
 
