@@ -1,49 +1,61 @@
-# Amazon-sales-dashboard
-Interactive Amazon India sales dashboard built using Microsoft Excel to analyze sales, profitability, product performance, orders, payment methods, fulfillment, and geographic trends.
+# Amazon India Sales Dashboard
+**Student:** Diljeet Kaur | **Tool Used:** Microsoft Excel
 
-## Dataset
+## 1. Project Overview
+This project involves creating an interactive Amazon India Sales dashboard as part of my Data Analyst Internship at SapphireIQ. The dashboard helps management analyse sales, profitability, product performance, order status, and operational trends to identify areas of strong performance and opportunities for improvement.
 
-Amazon India Sales dataset provided by Sapphire IQ as part of my internship project. The dataset contains information related to sales, profits, products, order status, payment methods, fulfillment methods, and shipping states.
+## 2. Dataset
+The Amazon India Sales dataset was provided by SapphireIQ as part of my internship project.
+- **Total Records:** 10,000 entries
+- **Total Columns:** 13
+- **Date Range:** 2024–2026
+- **Columns:** Order_ID, Order_Date, Category, Product, Quantity, Unit_Price_INR, Discount_Pct, Total_Sales_INR, Profit_INR, Payment_Method, Fulfillment, Order_Status, and Ship_State. The dataset contains information about customer orders, product categories, quantities, pricing, discounts, sales, profits, payment methods, fulfillment methods, order statuses, and shipping states.
 
-## Tools & Techniques
+## 3. Data Preparation
+- **Fields used:** Order_Date, Category, Product, Quantity, Unit_Price_INR, Discount_Pct, Total_Sales_INR, Profit_INR, Payment_Method, Fulfillment, Order_Status, and Ship_State.
+- **Calculated metrics:** Used Excel functions and Pivot Tables to calculate and summarise key business metrics.
+- **Order status analysis:** Analysed delivered, shipped, returned, and cancelled orders separately to understand order distribution and identify areas requiring attention.
 
-Microsoft Excel (SUM, COUNTA, COUNTIF, Pivot Tables, Pivot Charts, Slicers, Dashboard Creation)
+## 4. KPI Definitions
+- **Total Sales:** Sum of all values in Total_Sales_INR.
+- **Total Profit:** Sum of all values in Profit_INR.
+- **Total Orders:** Count of unique Order_ID values.
+- **Total Units Sold:** Sum of Quantity.
+- **Average Order Value (AOV):** Total Sales ÷ Total Orders.
+- **Profit Margin %:** (Total Profit ÷ Total Sales) × 100.
+- **Delivered Orders:** Count of orders with the status Delivered.
+- **Shipped Orders:** Count of orders with the status Shipped.
+- **Returned Orders:** Count of orders with the status Returned.
+- **Cancelled Orders:** Count of orders with the status Cancelled.
+- **Return Rate %:** (Returned Orders ÷ Total Orders) × 100.
+- **Cancellation Rate %:** (Cancelled Orders ÷ Total Orders) × 100.
 
-## Dashboard Preview
-
+## 5. Dashboard Preview
 <img width="1053" height="854" alt="amazon sales ss" src="https://github.com/user-attachments/assets/536eae18-48fc-4110-9346-cfb7daacb751" />
-
 
 [Amazon Sales Data.pdf](https://github.com/user-attachments/files/36163023/Amazon.Sales.Data.2.pdf)
 
-## What I Did
+## 6. Key Findings
+1. **July recorded the highest sales and profit**, followed by a noticeable decline in performance from September onwards.
+2. **Electronics & Mobiles** was the leading category in sales, profit, and units sold, contributing the most to overall business performance.
+3. Electronics & Mobiles recorded the highest number of returns, while **Apparel & Fashion** had the highest number of cancellations.
+4. **Maharashtra** was the top-performing state in terms of sales and profit, making it an important market for the business.
+5. **UPI** generated the highest sales and profit among payment methods, while **Amazon FBA** contributed the most among fulfillment methods.
 
-- Used Excel functions such as SUM, COUNTA, and COUNTIF to calculate key business metrics.
-- Created multiple Pivot Tables to summarise and analyse sales, profits, orders, units sold, and other business metrics.
-- Built Pivot Charts to visualise monthly trends, category and product performance, order status, payment methods, fulfillment methods, and geographic performance.
-- Designed an interactive dashboard with KPIs and visualizations to present the findings in a simple and structured format.
-- Added four slicers (Category, Order Status, Payment Method, and Ship State) to enable dynamic filtering and explore different aspects of the data.
-- Identified five key business insights and provided four recommendations based on the analysis.
+## 7. Recommendations
+1. Analyse the reasons for declining sales after July and introduce suitable offers or promotions to improve performance during slower months.
+2. Focus on maintaining the strong performance of Electronics & Mobiles while exploring opportunities to increase sales in other categories through targeted promotions.
+3. Investigate the reasons behind higher returns and cancellations to identify potential issues and improve customer satisfaction.
+4. Strengthen business operations in Maharashtra and explore opportunities to increase sales and profitability in other states.
 
-## Key Business Questions 
+## 8. How to Use the Dashboard
+The dashboard includes four interactive slicers that allow users to filter the visualisations:
+- **Category:** Filter performance by product category.
+- **Order Status:** View different order statuses, including delivered, shipped, returned, and cancelled orders.
+- **Payment Method:** Compare performance across payment methods.
+- **Ship State:** Explore sales and profit performance across different states.
+These slicers allow users to interact with the dashboard and explore different aspects of the business.
 
-- How is the business performing in terms of overall sales, profit, orders, and monthly trends?
-- Which product categories and individual products contribute the most to sales, profit, and units sold?
-- What is the order status distribution, and how do returns and cancellations affect business performance?
-- Which payment and fulfillment methods generate the highest sales and profit?
-- Which states contribute the most to overall sales, profit, and orders?
-- 
-## Key Outcomes
-
-- Identified Electronics & Mobiles as the leading category in sales, profit, and units sold.
-- Observed monthly sales and profit trends, including a decline in performance after July.
-- Identified Maharashtra as the highest-performing state in sales and profit.
-- Compared payment and fulfillment methods to understand their contribution to business performance.
-- Analysed category-wise returns and cancellations to identify areas requiring attention.
-
-## Files
-- Excel workbook
-  [Amazon Sales Data India.xlsx](https://github.com/user-attachments/files/36163479/Amazon.Sales.Data.India.xlsx)
-
-
-**Note:** The dashboard also includes five key insights and four business recommendations derived from the analysis.
+## 9. Files
+- **Excel Workbook:** 
+ [Amazon Sales Data India.xlsx](https://github.com/user-attachments/files/36163479/Amazon.Sales.Data.India.xlsx)
