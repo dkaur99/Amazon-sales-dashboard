@@ -31,9 +31,10 @@ The Amazon India Sales dataset was provided by SapphireIQ as part of my internsh
 - **Cancellation Rate %:** (Cancelled Orders ÷ Total Orders) × 100.
 
 ## 5. Dashboard Preview
-<img width="1053" height="854" alt="amazon sales ss" src="https://github.com/user-attachments/assets/536eae18-48fc-4110-9346-cfb7daacb751" />
+<img width="1082" height="865" alt="Screenshot 2026-12-30 235917" src="https://github.com/user-attachments/assets/23ae46a8-f38d-46d9-b3a2-79249711e630" />
 
-[Amazon Sales Data.pdf](https://github.com/user-attachments/files/36163023/Amazon.Sales.Data.2.pdf)
+[Amazon Sales Dashboard pdf.pdf](https://github.com/user-attachments/files/37024319/Amazon.Sales.Dashboard.pdf.pdf)
+
 
 ## 6. Key Findings
 1. **July recorded the highest sales and profit**, followed by a noticeable decline in performance from September onwards.
@@ -58,4 +59,5 @@ These slicers allow users to interact with the dashboard and explore different a
 
 ## 9. Files
 - **Excel Workbook:** 
- [Amazon Sales Data India.xlsx](https://github.com/user-attachments/files/36163479/Amazon.Sales.Data.India.xlsx)
+[Amazon Sales Data India.xlsx](https://github.com/user-attachments/files/37024389/Amazon.Sales.Data.India.xlsx)
+
